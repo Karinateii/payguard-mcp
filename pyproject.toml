@@ -1,0 +1,18 @@
+[project]
+name = "payguard-mcp"
+version = "0.1.0"
+description = "MCP server that lets Claude look up and score payments in PayGuard AI"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "httpx>=0.29.0",
+    "mcp[cli]>=2.4.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

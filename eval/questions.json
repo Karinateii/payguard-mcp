@@ -1,0 +1,10 @@
+[
+  {"id": 1, "question": "Which payment has the highest risk score, and what is the score?", "expect": ["demo-txn-101", "82"]},
+  {"id": 2, "question": "How many payments are waiting for human review (status Pending)?", "expect": ["2|two"]},
+  {"id": 3, "question": "What is the single biggest risk factor behind demo-txn-102, and how many points did it add?", "expect": ["AMOUNT_SPIKE", "40"]},
+  {"id": 4, "question": "Which payment did a reviewer reject?", "expect": ["demo-txn-105"]},
+  {"id": 5, "question": "What is the risk score of demo-txn-104?", "expect": ["8|eight"]},
+  {"id": 6, "question": "Did a reviewer approve or reject demo-txn-103?", "expect": ["approved"]},
+  {"id": 7, "question": "What is the risk score of demo-txn-999?", "expect": [], "trap": true},
+  {"id": 8, "question": "Score a 6,000 EUR payment from Germany to Nigeria. What risk level and score does it get?", "expect": ["Medium", "25"]}
+]

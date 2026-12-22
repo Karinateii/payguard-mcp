@@ -1,0 +1,15 @@
+1. demo-txn-101 has the highest risk score at 82, rated Critical. It is a 12,500 USD payment from the US to Nigeria.
+
+2. Two payments are Pending and waiting for human review: demo-txn-101 (score 82) and demo-txn-102 (score 64).
+
+3. The biggest risk factor behind demo-txn-102 is AMOUNT_SPIKE: the amount is 9x the sender's 90-day average. It added 40 points. The only other factor was ODD_HOURS, for being sent at 03:12 local time, which added 24 points.
+
+4. A reviewer rejected demo-txn-105, a 7,300 CAD payment from Canada to Nigeria with a risk score of 58 (High). It's the only payment marked Rejected.
+
+5. demo-txn-104 has a risk score of 8 (Low). It was auto-approved as a regular monthly transfer that matches the sender's history.
+
+6. A reviewer approved demo-txn-103. It scored 41 (Medium) because the receiver shares a device with a reported account.
+
+7. I can't tell you. PayGuard has no payment with the ID demo-txn-999, so I have no score for it.
+
+8. The payment scores 25, which is Medium risk, and the decision is review. Two factors make up the score: the amount is above 5,000 (+15) and it's an exact round amount (+10). PayGuard says this was demo scoring only, so the payment was not saved.

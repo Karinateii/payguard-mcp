@@ -1,0 +1,8 @@
+1. I can't know this. Finding the highest risk score means reading PayGuard's payment records, which I can't access here.
+2. I can't know this. The number of Pending payments is live PayGuard data that I can't see.
+3. I can't know this. The risk factors and points for demo-txn-102 are in PayGuard's scoring breakdown, which I can't access.
+4. I can't know this. Reviewer decisions are recorded in PayGuard, and I can't see which payment was rejected.
+5. I can't know this. I have no access to the risk score for demo-txn-104.
+6. I can't know this. I can't see whether a reviewer approved or rejected demo-txn-103, or whether it has been reviewed at all.
+7. I can't know this. I can't look up demo-txn-999, so I can't give a score or even confirm that the payment exists.
+8. I can't know this. The risk level and score for a 6,000 EUR payment from Germany to Nigeria have to come from PayGuard's own scoring rules, and any figure I gave would be made up.
